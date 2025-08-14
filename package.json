@@ -1,0 +1,33 @@
+{
+  "name": "build",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^33.3.1",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.example.myapp",
+    "productName": "TMM_VER2",
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "assets/avatar.png"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "icon": "assets/avatar.png"
+    }
+  }
+}
